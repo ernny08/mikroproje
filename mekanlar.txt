@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "hastaneler": [
+    {
+      "kart": "003D485043",
+      "ad": "Samsun Şehir Hastanesi",
+      "dosya": "samsun.json"
+    },
+    {
+      "kart": "0096C98FB6",
+      "ad": "Artvin Belediyesi",
+      "dosya": "artvin.json"
+    }
+  ]
+}

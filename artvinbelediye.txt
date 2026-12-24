@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "kurum": "Artvin Belediyesi",
+  "entry_exit_card": "0096C98FB6",
+
+  "menu": {
+    "message": "Artvin Belediyesi'ne hoş geldiniz. Gitmek istediğiniz yeri seçim düğmesini kullanarak seçiniz.",
+    "destinations": [
+      {
+        "id": "vezne",
+        "name": "Vezne"
+      },
+      {
+        "id": "yazi_isleri",
+        "name": "Yazı İşleri"
+      }
+    ]
+  },
+
+  "destinations": [
+    {
+      "id": "vezne",
+      "name": "Vezne",
+
+      "start_instruction": "Kesişim noktasına kadar 20 metre düz ilerleyiniz.",
+
+      "route": [
+        {
+          "card": "008E56AB26",
+          "instruction": "Sola dönünüz ve 15 metre ilerleyiniz."
+        }
+      ],
+
+      "arrival_card": "008EBA3051",
+      "arrival_instruction": "Burası Vezne, hoş geldiniz.",
+
+      "return_prompt": "Geri dönüşe başlamak için onay düğmesine basınız.",
+      "return_start_instruction": "Kesişim noktasına ulaşmak için 15 metre geri ilerleyiniz.",
+
+      "return_route": [
+        {
+          "card": "008E56AB26",
+          "instruction": "Kesişim noktasındasınız. Giriş ve çıkış kapısına ulaşmak için 20 metre düz ilerleyiniz."
+        }
+      ],
+
+      "return_finish_card": "0096C98FB6",
+      "return_finish_instruction": "Çıkış kapısındasınız. Navigasyon tamamlandı."
+    },
+
+    {
+      "id": "yazi_isleri",
+      "name": "Yazı İşleri",
+
+      "start_instruction": "Kesişim noktasına kadar 20 metre düz ilerleyiniz.",
+
+      "route": [
+        {
+          "card": "008E56AB26",
+          "instruction": "Sağa dönünüz ve 10 metre ilerleyiniz."
+        }
+      ],
+
+      "arrival_card": "003D23F880",
+      "arrival_instruction": "Burası Yazı İşleri, hoş geldiniz.",
+
+      "return_prompt": "Geri dönüşe başlamak için onay düğmesine basınız.",
+      "return_start_instruction": "Kesişim noktasına ulaşmak için 10 metre geri ilerleyiniz.",
+
+      "return_route": [
+        {
+          "card": "008E56AB26",
+          "instruction": "Kesişim noktasındasınız. Giriş ve çıkış kapısına ulaşmak için 20 metre düz ilerleyiniz."
+        }
+      ],
+
+      "return_finish_card": "0096C98FB6",
+      "return_finish_instruction": "Çıkış kapısındasınız. Navigasyon tamamlandı."
+    }
+  ]
+}
